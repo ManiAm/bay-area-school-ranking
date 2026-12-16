@@ -15,5 +15,5 @@ metrics:
   violence3: {category: safety, weight: 25, direction: low, label: Violent suspensions (3-year), unit: "per 100", year: "2023-24 to 2025-26"}
   drug3: {category: safety, weight: 25, direction: low, label: Drug/alcohol suspensions (3-year), unit: "per 100", year: "2023-24 to 2025-26"}
   graduation: {category: graduation, weight: 100, direction: high, label: Four-year graduation rate, unit: "%", year: "2025-26"}
-  credential: {category: teachers, weight: 50, direction: high, label: Clear teaching assignments (FTE), unit: "%", year: "2024-25"}
+  credential: {category: teachers, weight: 50, direction: high, label: Appropriately authorized teaching assignments (FTE), unit: "%", year: "2024-25"}
   ratio: {category: teachers, weight: 50, direction: low, label: Student/teacher ratio, unit: "students", year: "2025-26"}
