@@ -1,0 +1,25 @@
+{
+  "schools": 610,
+  "ranked": 183,
+  "eligible": 197,
+  "mapped": 608,
+  "types": {
+    "Public": 320,
+    "Charter": 72,
+    "Private": 218
+  },
+  "coverage": {
+    "math": 194,
+    "ela": 194,
+    "science": 188,
+    "cci": 188,
+    "college": 191,
+    "absence": 194,
+    "violence3": 193,
+    "drug3": 193,
+    "graduation": 194,
+    "credential": 194,
+    "ratio": 195
+  },
+  "version": "1.0"
+}

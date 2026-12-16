@@ -1,0 +1,8 @@
+node_modules
+.git
+.openai
+.cache
+data/processed
+dist
+.venv
+__pycache__

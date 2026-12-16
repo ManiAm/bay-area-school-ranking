@@ -1,0 +1,5 @@
+export type Metrics=Record<string,number|null|undefined>;
+export type School={id:string;name:string;city:string;county:string;district:string;address:string;zip:string;location:[number,number]|null;type:string;program:string;gradeSpan:string;website:string|null;eligible:boolean;reason:string|null;history:Record<string,Metrics>;metrics:Metrics;percentiles:Record<string,number>;scores:Record<string,number>;ranks:Record<string,number>};
+export type MetricDef={label:string;category:string;weight:number;direction:"high"|"low";unit:string;year:string;source:string};
+export type Dataset={asOf:string;baseYear:string;config:{version:string;categories:Record<string,string>;category_weights:Record<string,number>;metrics:Record<string,MetricDef>};sources:Record<string,[string,string]>;sourceFiles:Record<string,{url:string;bytes:number;sha256:string}>;summary:{schools:number;ranked:number;eligible:number;mapped:number;types:Record<string,number>;coverage:Record<string,number>};schools:School[]};
+export type DisplayMetric={label:string;unit:string;direction:"high"|"low";year:string;source?:string;category?:string;score?:boolean};

@@ -1,0 +1,19 @@
+version: "1.0"
+category_weights:
+  academics: 30
+  readiness: 25
+  safety: 20
+  graduation: 15
+  teachers: 10
+metrics:
+  math: {category: academics, weight: 40, direction: high, label: Math proficiency, unit: "%", year: "2025-26"}
+  ela: {category: academics, weight: 40, direction: high, label: English proficiency, unit: "%", year: "2025-26"}
+  science: {category: academics, weight: 20, direction: high, label: Science points, unit: "points", year: "2025-26"}
+  cci: {category: readiness, weight: 60, direction: high, label: College/career prepared, unit: "%", year: "2025-26"}
+  college: {category: readiness, weight: 40, direction: high, label: Enrolled in college within 12 months, unit: "%", year: "2023-24"}
+  absence: {category: safety, weight: 50, direction: low, label: Chronic absenteeism, unit: "%", year: "2025-26"}
+  violence3: {category: safety, weight: 25, direction: low, label: Violent suspensions (3-year), unit: "per 100", year: "2023-24 to 2025-26"}
+  drug3: {category: safety, weight: 25, direction: low, label: Drug/alcohol suspensions (3-year), unit: "per 100", year: "2023-24 to 2025-26"}
+  graduation: {category: graduation, weight: 100, direction: high, label: Four-year graduation rate, unit: "%", year: "2025-26"}
+  credential: {category: teachers, weight: 50, direction: high, label: Clear teaching assignments (FTE), unit: "%", year: "2024-25"}
+  ratio: {category: teachers, weight: 50, direction: low, label: Student/teacher ratio, unit: "students", year: "2025-26"}
