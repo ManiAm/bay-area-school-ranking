@@ -4,7 +4,7 @@ Interactive map and ranking of 610+ high schools across nine San Francisco Bay A
 
 ![Bay Area High School Explorer](pics/screenshot.png)
 
-**Data snapshot:** December 2026 · **Not** an official CDE ranking
+**Data snapshot:** December 2026 · **Not** an official CDE ranking · **[Ranking methodology](METHODOLOGY.md)**
 
 ## Features
 
@@ -112,27 +112,6 @@ All source code is in `src/`. The app is a static single-page application — no
 **Comparable cohort:** 197 traditional, non-virtual public/charter schools offering grades 9–12 (excludes alternative/DASS programs). Of those, **183 have complete data** across all five scoring categories and receive an overall rank. The remaining 14 are missing one or more required metrics (typically science scores or college/career data).
 
 All 610 schools are searchable and visible on the map regardless of ranking status.
-
-## Ranking methodology
-
-Five categories, weighted by default:
-
-| Category | Weight | Metrics |
-|---|---|---|
-| Academics | 30% | Math proficiency, English proficiency, science points |
-| College & career readiness | 25% | College/career prepared rate, college enrollment within 12 months |
-| Discipline & attendance | 20% | Chronic absenteeism, 3-year drug/alcohol suspensions, 3-year violent suspensions |
-| Graduation | 15% | Four-year graduation rate |
-| Teachers & resources | 10% | Credentialed teacher ratio, student-teacher ratio |
-
-Each metric is converted to a 0–100 peer percentile among eligible schools. Category scores are weighted averages of their metric percentiles. The overall score requires all five categories. Users can customize weights in the app.
-
-### Important caveats
-
-- Suspension rates measure **reported disciplinary actions**, not actual safety or drug use prevalence.
-- Academic scores are grade 11 proficiency tests, not individual student growth.
-- These rankings reflect this model only — they are **not** official CDE rankings.
-- Full methodology and source links are available in the app's Methodology tab.
 
 ## Rebuilding data from CDE sources
 

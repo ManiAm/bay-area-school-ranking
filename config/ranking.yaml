@@ -3,8 +3,8 @@ category_weights:
   academics: 30
   readiness: 25
   safety: 20
-  graduation: 15
-  teachers: 10
+  graduation: 10
+  teachers: 15
 metrics:
   math: {category: academics, weight: 40, direction: high, label: Math proficiency, unit: "%", year: "2025-26"}
   ela: {category: academics, weight: 40, direction: high, label: English proficiency, unit: "%", year: "2025-26"}
